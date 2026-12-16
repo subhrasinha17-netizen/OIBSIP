@@ -77,7 +77,7 @@ The project follows these major steps:
 
 ### 7.1 Monthly Sales Trend
 
-![Monthly Sales Trend](preview_graphs/01_monthly_sales.png)
+<img width="1190" height="490" alt="image" src="https://github.com/user-attachments/assets/765f89bf-1a23-48fb-ade0-3adc095f3b10" />
 
 **Explanation:**
 
@@ -85,7 +85,6 @@ The monthly sales trend illustrates how total revenue changes over the selected 
 
 ### 7.2 Quarterly Sales Analysis
 
-![Quarterly Sales Analysis](preview_graphs/02_quarterly_sales.png)
 
 **Explanation:**
 
