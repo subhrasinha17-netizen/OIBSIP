@@ -1,38 +1,221 @@
-# Exploratory Data Analysis on Retail Sales Data
+# Retail Sales Data Analysis – Exploratory Data Analysis (EDA)
 
-## Project Overview
-This project focuses on analysing retail sales data using Python to understand sales performance, customer behaviour, product demand and revenue patterns.
+## 1. Introduction
 
-## Objectives
-- Analyse overall sales performance.
-- Identify monthly and quarterly sales trends.
-- Understand customer demographics.
-- Identify top-selling products.
-- Examine revenue across product categories.
-- Explore relationships between numerical variables.
+Retail businesses generate large amounts of data through daily transactions. Analysing this data helps businesses understand customer purchasing behaviour, identify popular products, monitor sales performance and make better business decisions.
 
-## Tools and Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
+This project focuses on performing Exploratory Data Analysis (EDA) on retail sales data using Python. The analysis examines sales trends, customer demographics, product performance, category-wise revenue and payment preferences. Different statistical techniques and data visualisations are used to identify meaningful patterns and insights.
 
-## Dataset
-The project uses a sample retail sales dataset containing 600 records and 12 columns. The dataset is synthetic and intended for practice and demonstration.
+This project is completed as part of the **Oasis Infobyte Data Analytics Internship – Level 1, Task 1**.
 
-Methodology
-1. Data loading and inspection.
-2. Data cleaning and preparation.
-3. Descriptive statistical analysis.
-4. Sales trend analysis.
-5. Customer demographic analysis.
-6. Product and category analysis.
-7. Data visualisation and interpretation.
+## 2. Abstract
 
-## Expected Outcome
-The analysis aims to identify useful patterns in retail sales and provide business recommendations based on the findings.
+The primary objective of this project is to analyse retail sales data and identify important patterns in business performance and customer behaviour. The dataset contains information about customer details, transaction dates, products, product categories, quantities, prices, discounts and sales revenue.
 
-## Author
-Subhrajit Sinha
+Python libraries such as Pandas, NumPy, Matplotlib and Seaborn are used for data processing, statistical analysis and visualisation. The analysis includes monthly and quarterly sales trends, customer age and gender distribution, top-selling products, category-wise revenue and correlation among numerical variables.
+
+The findings help understand which products and categories contribute significantly to revenue, how sales change over time and how customer characteristics relate to purchasing patterns. Finally, the project provides practical recommendations that may help retailers improve their sales strategies and business performance.
+
+## 3. Objectives
+
+- To load, inspect and understand the retail sales dataset.
+- To identify missing values and examine data types.
+- To calculate descriptive statistics such as mean, median, mode and standard deviation.
+- To analyse monthly and quarterly sales trends.
+- To examine customer distribution by age group and gender.
+- To identify the top 10 best-selling products.
+- To compare revenue across different product categories.
+- To examine correlations among numerical variables.
+- To generate meaningful business insights and recommendations.
+
+## 4. Dataset Description
+
+The dataset used in this project contains 1,200 transaction records and 12 columns.
+
+**Note:** This is a synthetic sample dataset created for analytical practice. It does not represent actual transactions from a retail company.
+
+### Dataset Variables
+
+| Column | Description |
+|---|---|
+| Order ID | Unique identification number for each transaction |
+| Order Date | Date of the transaction |
+| Customer ID | Unique customer identification |
+| Customer Age | Age of the customer |
+| Gender | Gender of the customer |
+| Product | Name of the purchased product |
+| Category | Product category |
+| Quantity | Number of units purchased |
+| Unit Price | Price per unit |
+| Discount | Discount applied to the transaction |
+| Sales | Total sales value |
+| Payment Method | Method used for payment |
+
+## 5. Tools and Technologies Used
+
+- **Python:** Main programming language.
+- **Pandas:** Data manipulation and analysis.
+- **NumPy:** Numerical calculations.
+- **Matplotlib:** Data visualisation.
+- **Seaborn:** Statistical visualisation.
+- **Google Colab / Jupyter Notebook:** Coding and analysis environment.
+
+## 6. Methodology
+
+The project follows these major steps:
+
+1. **Data Loading:** Importing the retail sales dataset into Python using Pandas.
+2. **Data Inspection:** Checking the number of rows and columns, data types and missing values.
+3. **Descriptive Statistics:** Calculating mean, median, mode and standard deviation for numerical variables.
+4. **Data Preparation:** Converting date fields where necessary and creating additional analytical variables such as month, quarter and age groups.
+5. **Exploratory Data Analysis:** Analysing sales performance, customer demographics and product preferences.
+6. **Data Visualisation:** Creating charts to present the findings clearly.
+7. **Business Interpretation:** Explaining the patterns observed in each visualisation.
+8. **Recommendations:** Suggesting practical measures based on the analysis.
+
+## 7. Data Visualisation and Interpretation
+
+### 7.1 Monthly Sales Trend
+
+![Monthly Sales Trend](preview_graphs/01_monthly_sales.png)
+
+**Explanation:**
+
+The monthly sales trend illustrates how total revenue changes over the selected months. It helps identify periods of relatively high and low sales activity. Retailers can use this information to understand seasonal patterns, plan inventory and design promotional campaigns during weaker sales periods.
+
+### 7.2 Quarterly Sales Analysis
+
+![Quarterly Sales Analysis](preview_graphs/02_quarterly_sales.png)
+
+**Explanation:**
+
+The quarterly sales chart compares total revenue across different quarters. It provides a broader understanding of business performance over time and helps identify which quarter contributes more towards overall sales. This information can support quarterly planning and performance evaluation.
+
+### 7.3 Customer Age Group Distribution
+
+![Customer Age Group Distribution](preview_graphs/03_age_groups.png)
+
+**Explanation:**
+
+The age group analysis categorises customers into different age brackets to understand the distribution of buyers. It helps identify the customer age groups that contribute most to retail transactions. Businesses can use this information to develop suitable marketing strategies and product promotions for different customer segments.
+
+### 7.4 Gender-wise Customer Distribution
+
+![Gender-wise Customer Distribution](preview_graphs/08_gender_distribution.png)
+
+**Explanation:**
+
+This visualisation presents the distribution of customers by gender. It helps examine the composition of the customer base and identify differences in purchasing participation. Such information may help retailers understand their customer segments and plan more targeted marketing activities.
+
+### 7.5 Top 10 Best-Selling Products
+
+![Top 10 Best-Selling Products](preview_graphs/04_top_products.png)
+
+**Explanation:**
+
+The chart highlights the ten products with the highest total quantity sold. It helps identify products that are popular among customers. Retailers can use this information to maintain sufficient stock, improve product availability and focus on products with strong customer demand.
+
+### 7.6 Revenue by Product Category
+
+![Revenue by Product Category](preview_graphs/05_category_revenue.png)
+
+**Explanation:**
+
+The category-wise revenue chart compares the contribution of different product categories to total sales. It helps identify the categories generating relatively higher revenue and those requiring additional attention. Businesses can use these insights to improve product positioning and category-level sales strategies.
+
+### 7.7 Correlation Heatmap
+
+![Correlation Heatmap](preview_graphs/06_correlation_heatmap.png)
+
+**Explanation:**
+
+The correlation heatmap illustrates the relationship between numerical variables such as customer age, quantity, unit price, discount and sales. Correlation values help identify positive and negative associations between variables. However, correlation does not necessarily indicate a cause-and-effect relationship.
+
+### 7.8 Revenue by Payment Method
+
+![Revenue by Payment Method](preview_graphs/07_payment_revenue.png)
+
+**Explanation:**
+
+This chart compares total revenue generated through different payment methods. It provides an overview of customer payment preferences based on transaction revenue. Retailers can use this information to understand payment patterns and ensure convenient payment options are available to customers.
+
+## 8. Key Findings
+
+The exploratory analysis helps identify several important aspects of retail performance:
+
+- Monthly and quarterly sales visualisations provide an overview of changes in revenue over time.
+- Customer age group analysis helps identify the distribution of buyers across age categories.
+- Gender-wise analysis provides an overview of customer composition.
+- The top-selling products analysis identifies products with relatively higher sales quantities.
+- Category-wise revenue comparison highlights the contribution of different product categories.
+- The correlation heatmap helps examine relationships among numerical variables.
+- Payment method analysis provides insights into transaction preferences.
+
+The exact values and rankings should be interpreted from the generated charts and statistical outputs.
+
+## 9. Business Recommendations
+
+Based on the analytical framework, the following recommendations can be considered:
+
+1. **Inventory Management:** Retailers should maintain adequate stock of products with higher sales quantities to avoid stock shortages.
+2. **Targeted Marketing:** Marketing campaigns can be designed according to customer age groups and observed purchasing patterns.
+3. **Category Improvement:** Categories generating relatively lower revenue can be reviewed to identify opportunities for better pricing, promotion or product selection.
+4. **Sales Planning:** Monthly and quarterly sales trends can help businesses plan promotional activities and inventory requirements.
+5. **Payment Convenience:** Retailers should provide convenient payment options based on observed customer preferences.
+6. **Discount Evaluation:** Businesses should regularly examine discount patterns and their relationship with sales performance.
+
+## 10. Limitations of the Study
+
+- The dataset is synthetic and is intended for practice rather than representing an actual retail business.
+- The analysis is based on a limited number of transaction records.
+- The findings may not represent the behaviour of all retail customers.
+- Correlation analysis identifies associations but cannot establish causality.
+- The analysis does not include external factors such as competitor pricing, market conditions or customer income.
+
+## 11. Conclusion
+
+This project demonstrates how Exploratory Data Analysis can be used to understand retail sales performance and customer purchasing behaviour. Using Python and its data analysis libraries, the study examines sales trends, customer demographics, product performance, category-wise revenue and payment preferences.
+
+The visualisations and statistical analysis provide a structured understanding of the dataset and demonstrate how data-driven insights can support business decision-making. Overall, this project helped develop practical knowledge of data cleaning, statistical analysis, data visualisation and business interpretation using Python.
+
+## 12. Project Structure
+
+```text
+OIBSIP/
+│
+└── DataAnalytics-L1-EDARetailSales/
+    │
+    ├── OIBSIP_Retail_Sales_EDA.ipynb
+    ├── retail_sales_sample_dataset.csv
+    ├── README.md
+    │
+    └── preview_graphs/
+        ├── 01_monthly_sales.png
+        ├── 02_quarterly_sales.png
+        ├── 03_age_groups.png
+        ├── 04_top_products.png
+        ├── 05_category_revenue.png
+        ├── 06_correlation_heatmap.png
+        ├── 07_payment_revenue.png
+        └── 08_gender_distribution.png
+```
+
+## 13. How to Run the Project
+
+1. Download or clone this GitHub repository.
+2. Open the Jupyter Notebook or Google Colab.
+3. Upload the dataset file.
+4. Open `OIBSIP_Retail_Sales_EDA.ipynb`.
+5. Execute the code cells sequentially.
+6. Review the generated statistical outputs, charts and observations.
+
+## 14. Internship Information
+
+**Internship Provider:** Oasis Infobyte  
+**Track:** Data Analytics  
+**Level:** Level 1  
+**Task:** Task 1 – Exploratory Data Analysis on Retail Sales Data  
+
+---
+
+**Project developed for learning and practical application of Data Analytics using Python.**
