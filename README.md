@@ -93,7 +93,7 @@ The quarterly sales chart compares total revenue across different quarters. It p
 
 ### 7.3 Customer Age Group Distribution
 
-
+<img width="889" height="490" alt="image" src="https://github.com/user-attachments/assets/9cd3fdaa-0718-47e0-8c35-217278e698d8" />
 
 **Explanation:**
 
@@ -101,7 +101,7 @@ The age group analysis categorises customers into different age brackets to unde
 
 ### 7.4 Gender-wise Customer Distribution
 
-![Gender-wise Customer Distribution](preview_graphs/08_gender_distribution.png)
+<img width="508" height="504" alt="image" src="https://github.com/user-attachments/assets/8ce6978f-c7cf-4af7-8771-a9a41664527b" />
 
 **Explanation:**
 
@@ -109,7 +109,7 @@ This visualisation presents the distribution of customers by gender. It helps ex
 
 ### 7.5 Top 10 Best-Selling Products
 
-![Top 10 Best-Selling Products](preview_graphs/04_top_products.png)
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/470680de-d210-4105-9761-2be76737e490" />
 
 **Explanation:**
 
@@ -117,7 +117,7 @@ The chart highlights the ten products with the highest total quantity sold. It h
 
 ### 7.6 Revenue by Product Category
 
-![Revenue by Product Category](preview_graphs/05_category_revenue.png)
+<img width="889" height="489" alt="image" src="https://github.com/user-attachments/assets/70ff6d81-5d8d-4391-88ec-357457288b9f" />
 
 **Explanation:**
 
@@ -125,7 +125,7 @@ The category-wise revenue chart compares the contribution of different product c
 
 ### 7.7 Correlation Heatmap
 
-![Correlation Heatmap](preview_graphs/06_correlation_heatmap.png)
+<img width="820" height="590" alt="image" src="https://github.com/user-attachments/assets/eeb0c3b4-8ca3-4d19-b9f7-dbb506883e9e" />
 
 **Explanation:**
 
@@ -133,7 +133,7 @@ The correlation heatmap illustrates the relationship between numerical variables
 
 ### 7.8 Revenue by Payment Method
 
-![Revenue by Payment Method](preview_graphs/07_payment_revenue.png)
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/8a6995a0-f657-474e-8869-84375e2d3d15" />
 
 **Explanation:**
 
