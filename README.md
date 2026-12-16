@@ -200,15 +200,6 @@ OIBSIP/
         └── 08_gender_distribution.png
 ```
 
-## 13. How to Run the Project
-
-1. Download or clone this GitHub repository.
-2. Open the Jupyter Notebook or Google Colab.
-3. Upload the dataset file.
-4. Open `OIBSIP_Retail_Sales_EDA.ipynb`.
-5. Execute the code cells sequentially.
-6. Review the generated statistical outputs, charts and observations.
-
 ## 14. Internship Information
 
 **Internship Provider:** Oasis Infobyte  
@@ -216,6 +207,5 @@ OIBSIP/
 **Level:** Level 1  
 **Task:** Task 1 – Exploratory Data Analysis on Retail Sales Data  
 
----
 
-**Project developed for learning and practical application of Data Analytics using Python.**
+
