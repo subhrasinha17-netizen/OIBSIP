@@ -85,6 +85,7 @@ The monthly sales trend illustrates how total revenue changes over the selected 
 
 ### 7.2 Quarterly Sales Analysis
 
+<img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/22895bb5-f9a2-4d9b-b169-2ebdb856e0e0" />
 
 **Explanation:**
 
@@ -92,7 +93,7 @@ The quarterly sales chart compares total revenue across different quarters. It p
 
 ### 7.3 Customer Age Group Distribution
 
-![Customer Age Group Distribution](preview_graphs/03_age_groups.png)
+
 
 **Explanation:**
 
