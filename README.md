@@ -81,7 +81,7 @@ The project follows these major steps:
 
 **Explanation:**
 
-The monthly sales trend illustrates how total revenue changes over the selected months. It helps identify periods of relatively high and low sales activity. Retailers can use this information to understand seasonal patterns, plan inventory and design promotional campaigns during weaker sales periods.
+The monthly sales trend illustrates how total revenue changes over the selected months. It helps identify periods of relatively high and low sales activity. Retailers can use this information to understand seasonal patterns, plan inventory and design promotional campaigns during weaker sales periods.The graph shows monthly sales fluctuations throughout 2024. Sales reached their highest level in October and lowest in January, indicating variations in monthly business performance.
 
 ### 7.2 Quarterly Sales Analysis
 
