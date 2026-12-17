@@ -77,6 +77,22 @@ The project follows these major steps:
 
 ### 7.1 Monthly Sales Trend
 
+df["Month"] = df["Order Date"].dt.to_period("M")
+
+monthly_sales = df.groupby("Month")["Sales"].sum()
+
+plt.figure(figsize=(12, 5))
+monthly_sales.plot(kind="line", marker="o")
+
+plt.title("Monthly Sales Trend")
+plt.xlabel("Month")
+plt.ylabel("Total Sales")
+plt.xticks(rotation=45)
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+     
+
 <img width="1190" height="490" alt="image" src="https://github.com/user-attachments/assets/765f89bf-1a23-48fb-ade0-3adc095f3b10" />
 
 **Explanation:**
@@ -84,6 +100,22 @@ The project follows these major steps:
 The monthly sales trend illustrates how total revenue changes over the selected months. It helps identify periods of relatively high and low sales activity. Retailers can use this information to understand seasonal patterns, plan inventory and design promotional campaigns during weaker sales periods.The graph shows monthly sales fluctuations throughout 2024. Sales reached their highest level in October and lowest in January, indicating variations in monthly business performance.
 
 ### 7.2 Quarterly Sales Analysis
+
+**Code:**
+
+df["Quarter"] = df["Order Date"].dt.to_period("Q")
+
+quarterly_sales = df.groupby("Quarter")["Sales"].sum()
+
+plt.figure(figsize=(10, 5))
+quarterly_sales.plot(kind="line", marker="o")
+
+plt.title("Quarterly Sales Trend")
+plt.xlabel("Quarter")
+plt.ylabel("Total Sales")
+plt.grid(True)
+plt.tight_layout()
+plt.show()
 
 <img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/22895bb5-f9a2-4d9b-b169-2ebdb856e0e0" />
 
@@ -93,6 +125,27 @@ The quarterly sales chart compares total revenue across different quarters. It p
 
 ### 7.3 Customer Age Group Distribution
 
+**Code:**
+
+df["Age Group"] = pd.cut(
+    df["Customer Age"],
+    bins=[0, 20, 30, 40, 50, 60, 100],
+    labels=["Below 20", "21-30", "31-40",
+            "41-50", "51-60", "Above 60"]
+)
+
+age_distribution = df["Age Group"].value_counts().sort_index()
+
+plt.figure(figsize=(9, 5))
+age_distribution.plot(kind="bar")
+
+plt.title("Customer Age Group Distribution")
+plt.xlabel("Age Group")
+plt.ylabel("Number of Customers")
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.show()
+
 <img width="889" height="490" alt="image" src="https://github.com/user-attachments/assets/9cd3fdaa-0718-47e0-8c35-217278e698d8" />
 
 **Explanation:**
@@ -100,6 +153,22 @@ The quarterly sales chart compares total revenue across different quarters. It p
 The age group analysis categorises customers into different age brackets to understand the distribution of buyers. It helps identify the customer age groups that contribute most to retail transactions. Businesses can use this information to develop suitable marketing strategies and product promotions for different customer segments. The graph shows the distribution of customers across different age groups. Customers aged **21–30 and 41–50** form the largest groups, while those below 20 represent the smallest customer segment.
 
 ### 7.4 Gender-wise Customer Distribution
+
+**Code:**
+
+gender_count = df["Gender"].value_counts()
+
+plt.figure(figsize=(6, 6))
+plt.pie(
+    gender_count,
+    labels=gender_count.index,
+    autopct="%1.1f%%",
+    startangle=90
+)
+
+plt.title("Customer Gender Distribution")
+plt.show()
+     
 
 <img width="508" height="504" alt="image" src="https://github.com/user-attachments/assets/8ce6978f-c7cf-4af7-8771-a9a41664527b" />
 
