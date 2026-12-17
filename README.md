@@ -77,6 +77,8 @@ The project follows these major steps:
 
 ### 7.1 Monthly Sales Trend
 
+**Code:**
+
 df["Month"] = df["Order Date"].dt.to_period("M")
 
 monthly_sales = df.groupby("Month")["Sales"].sum()
