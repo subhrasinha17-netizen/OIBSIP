@@ -178,6 +178,26 @@ This visualisation presents the distribution of customers by gender. It helps ex
 
 ### 7.5 Top 10 Best-Selling Products
 
+**Code:**
+
+top_products = (
+    df.groupby("Product")["Quantity"]
+    .sum()
+    .sort_values(ascending=False)
+    .head(10)
+)
+
+plt.figure(figsize=(10, 6))
+top_products.sort_values().plot(kind="barh")
+
+plt.title("Top 10 Best-Selling Products")
+plt.xlabel("Total Quantity Sold")
+plt.ylabel("Product")
+plt.tight_layout()
+plt.show()
+
+print(top_products)
+     
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/470680de-d210-4105-9761-2be76737e490" />
 
 **Explanation:**
@@ -185,6 +205,27 @@ This visualisation presents the distribution of customers by gender. It helps ex
 The chart highlights the ten products with the highest total quantity sold. It helps identify products that are popular among customers. Retailers can use this information to maintain sufficient stock, improve product availability and focus on products with strong customer demand. The graph shows the top 10 best-selling products based on total quantity sold. Shampoo ranks first, followed by Power Bank and Coffee Mug, while Hoodie has the lowest sales among the top 10 products. 
 
 ### 7.6 Revenue by Product Category
+
+**Code:**
+
+category_revenue = (
+    df.groupby("Category")["Sales"]
+    .sum()
+    .sort_values(ascending=False)
+)
+
+plt.figure(figsize=(9, 5))
+category_revenue.plot(kind="bar")
+
+plt.title("Revenue by Product Category")
+plt.xlabel("Product Category")
+plt.ylabel("Total Revenue")
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.show()
+
+print(category_revenue)
+     
 
 <img width="889" height="489" alt="image" src="https://github.com/user-attachments/assets/70ff6d81-5d8d-4391-88ec-357457288b9f" />
 
@@ -194,6 +235,27 @@ The category-wise revenue chart compares the contribution of different product c
 
 ### 7.7 Correlation Heatmap
 
+**Code:**
+
+correlation = df.select_dtypes(
+    include=np.number
+).corr()
+
+plt.figure(figsize=(9, 6))
+
+sns.heatmap(
+    correlation,
+    annot=True,
+    cmap="coolwarm",
+    fmt=".2f"
+)
+
+plt.title("Correlation Matrix of Numerical Variables")
+plt.tight_layout()
+plt.show()
+     
+
+
 <img width="820" height="590" alt="image" src="https://github.com/user-attachments/assets/eeb0c3b4-8ca3-4d19-b9f7-dbb506883e9e" />
 
 **Explanation:**
@@ -201,6 +263,23 @@ The category-wise revenue chart compares the contribution of different product c
 The correlation heatmap illustrates the relationship between numerical variables such as customer age, quantity, unit price, discount and sales. Correlation values help identify positive and negative associations between variables. However, correlation does not necessarily indicate a cause-and-effect relationship. The heatmap shows relationships between numerical variables. **Sales has a stronger positive correlation with Unit Price (0.69) and Quantity (0.55)**, while Customer Age and Discount show very weak correlations with Sales.
 
 ### 7.8 Revenue by Payment Method
+
+**Code:**
+
+payment_sales = df.groupby("Payment Method")["Sales"].sum()
+
+plt.figure(figsize=(8, 5))
+payment_sales.plot(kind="bar")
+
+plt.title("Sales by Payment Method")
+plt.xlabel("Payment Method")
+plt.ylabel("Total Sales")
+plt.xticks(rotation=30)
+plt.tight_layout()
+plt.show()
+
+print(payment_sales)
+     
 
 <img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/8a6995a0-f657-474e-8869-84375e2d3d15" />
 
